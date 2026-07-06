@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- BMI Categories -->
+    <color name="bmi_underweight">#3498DB</color> <!-- Blue -->
+    <color name="bmi_normal">#2ECC71</color>      <!-- Green -->
+    <color name="bmi_overweight">#F39C12</color>   <!-- Orange -->
+    <color name="bmi_obese_i">#E67E22</color>     <!-- Dark Orange -->
+    <color name="bmi_obese_ii">#E74C3C</color>     <!-- Red -->
+    <color name="bmi_obese_iii">#C0392B</color>    <!-- Dark Red -->
+
+    <!-- Theme Colors (Standard M3 will be used via themes.xml, but we can define some custom ones) -->
+    <color name="primary">#6750A4</color>
+    <color name="secondary">#625B71</color>
+    <color name="tertiary">#7D5260</color>
+</resources>

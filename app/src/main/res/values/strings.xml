@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="title_bmi_calculator">BMI Calculator</string>
+
+    <!-- Input Fields -->
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="height_ft">Height (ft)</string>
+    <string name="height_in">Height (in)</string>
+    <string name="weight_lb">Weight (lb)</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+
+    <!-- Buttons -->
+    <string name="calculate">Calculate BMI</string>
+    <string name="clear">Clear</string>
+    <string name="share">Share Result</string>
+    <string name="save_as_image">Save as Image</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+    <string name="delete_all">Delete All</string>
+
+    <!-- Results -->
+    <string name="your_bmi">Your BMI</string>
+    <string name="bmi_category">Category</string>
+    <string name="ideal_weight">Ideal Weight Range</string>
+    <string name="health_advice">Health Advice</string>
+    <string name="healthy_tips">Healthy Tips</string>
+    <string name="calories_suggestion">Daily Calories</string>
+    <string name="water_intake">Water Intake</string>
+
+    <!-- Categories -->
+    <string name="underweight">Underweight</string>
+    <string name="normal_weight">Normal Weight</string>
+    <string name="overweight">Overweight</string>
+    <string name="obese_i">Obesity Class I</string>
+    <string name="obese_ii">Obesity Class II</string>
+    <string name="obese_iii">Obesity Class III</string>
+
+    <!-- Advice Messages -->
+    <string name="advice_underweight">You are underweight. Consider a nutrition-rich diet and consult a nutritionist.</string>
+    <string name="advice_normal">Congratulations! You have a healthy body weight. Maintain your lifestyle.</string>
+    <string name="advice_overweight">You are slightly overweight. Regular exercise and a balanced diet are recommended.</string>
+    <string name="advice_obese">You are in the obesity range. It is highly recommended to consult a healthcare professional.</string>
+
+    <!-- Tips -->
+    <string name="tip_underweight">Eat more frequently. Choose nutrient-rich foods.</string>
+    <string name="tip_normal">Keep up the good work! Stay active and hydrated.</string>
+    <string name="tip_overweight">Try to incorporate 30 minutes of cardio daily.</string>
+    <string name="tip_obese">Focus on gradual, sustainable lifestyle changes.</string>
+
+    <!-- Validation -->
+    <string name="err_empty_field">Field cannot be empty</string>
+    <string name="err_invalid_value">Please enter a valid value</string>
+    <string name="err_unrealistic">Value seems unrealistic</string>
+
+    <!-- Settings -->
+    <string name="theme_selection">Theme</string>
+    <string name="unit_selection">Units</string>
+    <string name="vibration">Vibration</string>
+    <string name="animations">Animations</string>
+    <string name="metric">Metric (kg, cm)</string>
+    <string name="imperial">Imperial (lb, ft/in)</string>
+
+    <!-- Share Intent -->
+    <string name="share_message">My BMI is %1$s (%2$s). Calculated using BMI Calculator.</string>
+
+    <!-- Footer -->
+    <string name="footer_text">Made with Android Studio</string>
+</resources>
